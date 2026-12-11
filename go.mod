@@ -3,7 +3,7 @@ module github.com/resnostyle/ha-mqtt
 go 1.26
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/grandcat/zeroconf v1.0.0
 	github.com/resnostyle/mqttkit v0.0.5
 	github.com/showwin/speedtest-go v1.8.3
